@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-de-company-register",
+  "version": "0.1.0",
+  "description": "de-company-register: German company register lookups from the Laender justice ministries' joint register portal.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-de-company-register": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "de-company-register"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-de-company-register.git"
+  },
+  "mcpName": "io.github.pipeworx-io/de-company-register",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "de-company-register",
+    "gatewaySlug": "de-company-register",
+    "sourceHash": "v1-5ffcc18d188030ca7d9d4a247fb3944b78131e25f09d50e9bb1c46a48fd33b13",
+    "sourceCommit": "6d89755506029d5e3ce1d332787b26c7db18a843"
+  }
+}

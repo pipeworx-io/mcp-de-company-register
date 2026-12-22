@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pipeworx-io/de-company-register",
+  "title": "De Company Register",
+  "description": "de-company-register: German company register lookups from the Laender justice ministries' joint…",
+  "version": "0.1.0",
+  "websiteUrl": "https://pipeworx.io/packs/de-company-register",
+  "repository": {
+    "url": "https://github.com/pipeworx-io/mcp-de-company-register",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gateway.pipeworx.io/de-company-register/mcp"
+    }
+  ]
+}
